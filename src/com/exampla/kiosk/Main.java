@@ -1,5 +1,7 @@
 package com.exampla.kiosk;
 
+import java.util.ArrayList;
+
 import java.util.Scanner;
 
 public class Main {
@@ -26,15 +28,57 @@ public class Main {
                 System.out.println(" CheesBurger W 6.9 입니다.");
             } else if (num == 4) {
                 System.out.println(" HamBurger   W 5.4 입니다");
-            } else if(num == 0) {
+            } else if (num == 0) {
                 System.out.println("종료합니다");
                 break;
-            }else{
+            } else {
                 System.out.println(" 잘못된입력입니다");
             }
-           }
+            // 리스트 선언
         }
-    }
+            //클래스 객체 생성
+                MenuItem menuItem1 = new MenuItem("Shakeburger", 6900, "토마토, 양상추, 쉑소스가 토핑된 치즈버거");
+                MenuItem menuItem2 = new MenuItem("SmokeShack", 8900, "베이컨, 체리 페퍼의 쉑소스가 토핑된 치즈버거");
+                MenuItem menuItem3 = new MenuItem("CheesBurger", 6900, "포테이토 번과 비프패티, 치즈가 토핑된 치즈버거");
+                MenuItem menuItem4 = new MenuItem("Hamburger", 5400, "비프패티를 기반으로 야채가 들어간 치즈버거");
+
+                ArrayList<String> menuItems = new ArrayList<>();
+                menuItems.add("Shakeburger");
+                menuItems.add("SmokeShack");
+                menuItems.add("CheesBurger");
+                menuItems.add("Hamburger");
+
+                ArrayList<Integer> arrayList = new ArrayList<>();
+                arrayList.add(1);
+                arrayList.add(2);
+                arrayList.add(3);
+                arrayList.add(4);
+
+
+
+         //       menuItem1.add(menuItem1.name + menuItem1.price + menuItem1.explain);
+
+         //       menuItems.add("Shakeburger" + 6900 + "토마토, 양상추, 쉑소스가 토핑된 치즈버거");
+         //       menuItems.add("SmokeShack" + 8900 + "베이컨, 체리 페퍼에 쉑소스가 토핑된 치즈버거");
+         //       menuItems.add("CheesBurger" + 6900 + "포테이토 번과 비프패티, 치즈가 토핑된 치즈버거");
+         //       menuItems.add("Hamburger" + 5400 + "비프패티를 기반으로 야채가 들어간 치즈버거");
+
+                Scanner sc = new Scanner(System.in);
+
+        //        MenuItem menuItem1 = new MenuItem("Shakeburger", 6900, "토마토, 양상추, 쉑소스가 토핑된 치즈버거");
+        //        System.out.println("menuitem1 = " + menuItem1);
+        //        MenuItem menuItem2 = new MenuItem("SmokeShack", 8900, "베이컨,체리 페퍼의 쉑소스가 토핑된 치즈버거");
+        //        System.out.println("menuitem2 = " + menuItem2);
+        //        MenuItem menuItem3 = new MenuItem("CheesBurger", 6900, "포테이토 번과 비프패티, 치즈가 토핑된 치즈버거");
+        //        System.out.println("menuitem3 = " + menuItem3);
+        //        MenuItem menuItem4 = new MenuItem("HamBurger", 5400, "비프패티를 기반으로 야채가 들어간 기본버거");
+        //        System.out.println("menuitem4 = " + menuItem4);
+
+
+                //      String getName () {
+                //          return this.name;
+            }
+        }
 
 
 
